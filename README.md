@@ -8,5 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/akshayasasikumar20/day-9/tree/master/0424-longest-repeating-character-replacement) |
 | [0541-reverse-string-ii](https://github.com/akshayasasikumar20/day-9/tree/master/0541-reverse-string-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/akshayasasikumar20/day-9/tree/master/0424-longest-repeating-character-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/akshayasasikumar20/day-9/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
